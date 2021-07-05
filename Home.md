@@ -5,5 +5,5 @@ Here you can find our collective resources and information regarding the project
 
 Contents:
 * About
-* Branch Notation
+* [Contribution Guidelines](https://github.com/team2-software-developers/Pathfinder/wiki/Contribution-Guidelines)
 * Research and Resources
