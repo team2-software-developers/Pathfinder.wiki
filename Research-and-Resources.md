@@ -19,14 +19,13 @@ https://mongoosejs.com/docs/guide.html
 
 **Insomnia docs:**
 https://support.insomnia.rest/
-  - Most popular articles: 
-  - https://support.insomnia.rest/collection/105-inso-cli
+  - [Most popular insomnia articles](https://support.insomnia.rest/collection/105-inso-cli)
 
 **Fetch API:**
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 
 **CORS:** 
-https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
-https://expressjs.com/en/resources/middleware/cors.html
-https://www.npmjs.com/package/cors
-https://www.youtube.com/watch?v=PNtFSVU-YTI
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+- https://expressjs.com/en/resources/middleware/cors.html
+- https://www.npmjs.com/package/cors
+- https://www.youtube.com/watch?v=PNtFSVU-YTI
